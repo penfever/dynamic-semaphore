@@ -1,0 +1,18 @@
+[project]
+name = "dynamic-semaphore"
+version = "0.1.0"
+description = "Adaptive concurrency primitives inspired by Netflix concurrency-limits."
+authors = [{ name = "Benjamin Feuer" }]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
