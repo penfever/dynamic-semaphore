@@ -15,6 +15,7 @@ from .dynamic import DynamicSemaphore
 from .limits import (
     AIMDConfig,
     AIMDLimit,
+    Gradient2Config,
     Gradient2Limit,
     LimitAlgorithm,
     VegasConfig,
@@ -27,6 +28,7 @@ __all__ = [
     "AIMDLimit",
     "AdaptiveLimiter",
     "DynamicSemaphore",
+    "Gradient2Config",
     "Gradient2Limit",
     "LimitAlgorithm",
     "Reservation",
